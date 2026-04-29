@@ -1,0 +1,87 @@
+.app {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.heading {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.searchBar {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto 28px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.searchBar:focus {
+  outline: 2px solid #646cff;
+  outline-offset: 2px;
+}
+
+.countriesContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 20px;
+}
+
+.countryCard {
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 200px;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 220px;
+  padding: 16px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: #fafafa;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.countryFlag {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  display: block;
+}
+
+.countryName {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+@media (prefers-color-scheme: dark) {
+  .searchBar {
+    border-color: #444;
+    background: #1a1a1a;
+    color: #f5f5f5;
+  }
+
+  .countryCard {
+    border-color: #333;
+    background: #222;
+  }
+}
